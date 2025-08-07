@@ -1,0 +1,8 @@
+[server]
+enableCORS = false
+enableWebsocketCompression = false
+allowedOrigins = ["*"]  # Or specify your domain, e.g., "https://apps.blooprintanalytics.in"
+port = 8501
+
+[browser]
+serverAddress = "streamlit"
